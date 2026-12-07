@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Strikers — a two-minute soccer final</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14092b; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #f4f1de;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  header { text-align: center; padding: 14px 12px 6px; }
+  header h1 { margin: 0; font-size: 26px; letter-spacing: 1px; color: #ffe66d; }
+  header p { margin: 4px 0 0; font-size: 14px; color: #d8cfe8; }
+  #wrap { padding: 8px; }
+  canvas {
+    display: block;
+    width: 960px;
+    height: 600px;
+    max-width: 96vw;
+    max-height: calc(96vw * 0.625);
+    border-radius: 12px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    background: #2f9e4f;
+    cursor: crosshair;
+  }
+  footer { padding: 8px 16px 20px; font-size: 13px; color: #b9aed1; text-align: center; max-width: 960px; }
+  footer b { color: #ffe66d; }
+  kbd {
+    background: #2b1a4d; border: 1px solid #6b5a8a; border-radius: 4px;
+    padding: 0 5px; font-family: inherit; color: #fff;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>SUNSET STRIKERS</h1>
+  <p>Azure FC vs Crimson Rovers — a two-minute final under the lights. You are Azure, the ringed player.</p>
+</header>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+</div>
+<footer>
+  <b>Move</b> <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys &nbsp;·&nbsp;
+  <b>Sprint</b> <kbd>Shift</kbd> (drains stamina) &nbsp;·&nbsp;
+  <b>Shoot</b> <kbd>Space</kbd> — hold to charge, release to strike &nbsp;·&nbsp;
+  <b>Pass</b> <kbd>X</kbd> or click a teammate &nbsp;·&nbsp;
+  <b>Pause</b> <kbd>P</kbd> &nbsp;·&nbsp; <b>Mute</b> <kbd>M</kbd><br>
+  First to lead when the clock hits 00:00 takes the Sunset Cup. No network, no files beyond this folder — just the game.
+</footer>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
